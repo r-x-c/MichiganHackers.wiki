@@ -1,7 +1,7 @@
 Welcome to the MichiganHackers wiki!
 
-### Ubuntu Linux 16.04
-# Install
+# Ubuntu Linux 16.04
+### Install
 `git clone https://github.com/r-x-c/MichiganHackers`
 `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv EA312927`
 `echo "deb http://repo.mongodb.com/apt/ubuntu xenial/mongodb-enterprise/3.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-enterprise.list`
@@ -22,6 +22,6 @@ sudo systemctl status mongodb`
 `systemctl daemon-reload`
 
 
-# Run Shell
+### Run Shell
 `sudo mongo`
 
